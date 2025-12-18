@@ -1,0 +1,218 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+background-color: #ffffff;
+color: #111111;
+line-height: 1.6;
+}
+
+
+.navbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #eaeaea;
+    background: linear-gradient(90deg, #c69932, #447057); /* Golden to Green gradient */
+    color: white; /* Ensure text is visible on the gradient */
+    z-index: 1000; /* Ensures it stays in front of other elements */
+}
+
+.navbar nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white; /* Adjust text color for better contrast */
+    font-size: 0.9rem;
+}
+
+.navbar nav a:hover {
+    text-decoration: underline;
+}
+
+
+.logo {
+font-size: 1.5rem;
+font-weight: bold;
+}
+
+
+.video-banner {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1; /* Ensures the video stays behind the text */
+    filter: sepia(0.7) grayscale(0.5) contrast(1.2) brightness(0.9); /* Retro effect */
+}
+
+.hero {
+    position: relative;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    color: white; /* Ensure text is visible on the video */
+}
+
+.hero h1 {
+    font-size: 3rem;
+    z-index: 1000; /* Keeps text above the video */
+}
+
+.hero p {
+    font-size: 1.1rem;
+    
+    margin-bottom: 400px;
+    color: #f0f0f0;
+    z-index: 1000; /* Keeps text above the video */
+}
+
+
+.catalogue {
+padding: 60px 40px;
+}
+
+
+.catalogue h2 {
+text-align: center;
+margin-bottom: 40px;
+font-size: 2rem;
+}
+
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 30px;
+}
+
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+.card p {
+margin-top: 10px;
+font-size: 0.95rem;
+}
+
+
+.contact {
+background-color: #f7f7f7;
+padding: 60px 40px;
+text-align: center;
+}
+
+
+.contact-links {
+margin-top: 20px;
+}
+
+
+.icon-link {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 56px;
+height: 56px;
+margin: 0 12px;
+border-radius: 50%;
+border: 1px solid #111111;
+text-decoration: none;
+}
+
+
+.icon {
+width: 24px;
+height: 24px;
+fill: #111111;
+}
+
+
+.icon-link:hover {
+background-color: #111111;
+}
+
+
+.icon-link:hover .icon {
+fill: #ffffff;
+}
+
+
+.contact-links a:hover {
+background-color: #111111;
+color: #ffffff;
+}
+
+
+.footer {
+padding: 20px;
+text-align: center;
+font-size: 0.8rem;
+border-top: 1px solid #eaeaea;
+}
+
+/* Instagram Icon */
+.icon-link[aria-label="Instagram"] {
+    border-color: #E4405F; /* Instagram brand color */
+    background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF, #515BD4); /* Instagram gradient */
+    color: white;
+}
+
+.icon-link[aria-label="Instagram"] .icon {
+    fill: white;
+}
+
+.icon-link[aria-label="Instagram"]:hover {
+    background: linear-gradient(45deg, #DD2A7B, #F58529, #515BD4, #8134AF);
+}
+
+/* WhatsApp Icon */
+.icon-link[aria-label="WhatsApp"] {
+    border-color: #25D366; /* WhatsApp brand color */
+    background-color: #25D366;
+    color: white;
+}
+
+.icon-link[aria-label="WhatsApp"] .icon {
+    fill: white;
+}
+
+.icon-link[aria-label="WhatsApp"]:hover {
+    background-color: #128C7E; /* Darker WhatsApp green for hover */
+}
